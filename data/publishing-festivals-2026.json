@@ -1,0 +1,2960 @@
+[
+  {
+    "id": "rsj-virtual-romance-book-convention",
+    "name": "RSJ Virtual Romance Book Convention",
+    "category": "publishing",
+    "subcategory": "writers-conference",
+    "importance": "regional",
+    "start_date": "2026-07-09",
+    "end_date": "2026-07-11",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "authors"
+    ],
+    "source": {
+      "url": "https://rsjconvention.com/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "readercon-35",
+    "name": "Readercon 35",
+    "category": "publishing",
+    "subcategory": "writers-conference",
+    "importance": "regional",
+    "start_date": "2026-07-09",
+    "end_date": "2026-07-12",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "authors"
+    ],
+    "source": {
+      "url": "https://readercon.org/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "columbus-book-festival",
+    "name": "Columbus Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-07-11",
+    "end_date": "2026-07-12",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.columbusbookfestival.org/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "payson-book-festival",
+    "name": "Payson Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-07-18",
+    "end_date": "2026-07-18",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://paysonbookfestival.org/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "9th-annual-detroit-festival-of-books",
+    "name": "9th Annual Detroit Festival of Books",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-07-19",
+    "end_date": "2026-07-19",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://detroitbookfest.com/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "national-book-club-conference",
+    "name": "National Book Club Conference",
+    "category": "publishing",
+    "subcategory": "writers-conference",
+    "importance": "regional",
+    "start_date": "2026-07-31",
+    "end_date": "2026-08-02",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "authors"
+    ],
+    "source": {
+      "url": "https://nationalbookclubconference.com/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "willamette-writers-conference",
+    "name": "Willamette Writers Conference",
+    "category": "publishing",
+    "subcategory": "writers-conference",
+    "importance": "regional",
+    "start_date": "2026-07-31",
+    "end_date": "2026-07-31",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "authors"
+    ],
+    "source": {
+      "url": "https://willamettewriters.org/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "black-authors-festival",
+    "name": "Black Authors Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-08-01",
+    "end_date": "2026-08-01",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.blackauthorsfestival.com/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "rockin-romance-readers",
+    "name": "Rockin' Romance Readers",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-08-01",
+    "end_date": "2026-08-01",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://rockinromancereaders.com/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "margins-book-festival",
+    "name": "Margins Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-08-07",
+    "end_date": "2026-08-09",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.thewordfordiversity.org/margins",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "lewisburg-literary-festival",
+    "name": "Lewisburg Literary Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-08-07",
+    "end_date": "2026-08-08",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.lewisburgliteraryfestival.com/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "mississippi-gulf-coast-book-festival",
+    "name": "Mississippi Gulf Coast Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-08-08",
+    "end_date": "2026-08-08",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.coastalmississippi.com/events/mississippi-gulf-coast-book-festival/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "east-hampton-librarys-authors-night",
+    "name": "East Hampton Library's Authors Night",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-08-08",
+    "end_date": "2026-08-08",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://authorsnight.org/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "mid-ohio-indie-author-book-expo",
+    "name": "Mid-Ohio Indie Author Book Expo",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-08-08",
+    "end_date": "2026-08-08",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.midohioindies.com/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "the-adirondack-family-book-festival",
+    "name": "The Adirondack Family Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-08-15",
+    "end_date": "2026-08-15",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://adirondackfamilybookfestival.com/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "killer-nashville",
+    "name": "Killer Nashville",
+    "category": "publishing",
+    "subcategory": "writers-conference",
+    "importance": "regional",
+    "start_date": "2026-08-20",
+    "end_date": "2026-08-20",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "authors"
+    ],
+    "source": {
+      "url": "https://register.killernashville.com/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "lubbock-book-festival",
+    "name": "Lubbock Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-08-22",
+    "end_date": "2026-08-22",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.lubbockbookfest.com/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "library-of-congress-national-book-festival",
+    "name": "Library of Congress National Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-08-22",
+    "end_date": "2026-08-22",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://america250.org/event/national-book-festival/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "needs-verification"
+  },
+  {
+    "id": "la-kids-book-festival",
+    "name": "LA Kids Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-08-23",
+    "end_date": "2026-08-23",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.lakidsbookfestival.com/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "harlem-book-fair",
+    "name": "Harlem Book Fair",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-08-29",
+    "end_date": "2026-08-29",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.harlembookfair.com/hbf2018-exhibitor-application",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "needs-verification"
+  },
+  {
+    "id": "writercon",
+    "name": "WriterCon",
+    "category": "publishing",
+    "subcategory": "writers-conference",
+    "importance": "regional",
+    "start_date": "2026-09-04",
+    "end_date": "2026-09-07",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "authors"
+    ],
+    "source": {
+      "url": "https://writercon.com/about-writercon-2026/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "carolina-mountains-literary-festival",
+    "name": "Carolina Mountains Literary Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-09-10",
+    "end_date": "2026-09-12",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://cmlitfest.net/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "printers-row-lit-fest",
+    "name": "Printers Row Lit Fest",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-09-12",
+    "end_date": "2026-09-13",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://printersrowlitfest.org/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "baltimore-book-festival",
+    "name": "Baltimore Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-09-12",
+    "end_date": "2026-09-13",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://baltimore.org/event/baltimore-book-festival-2/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "bookish-camp",
+    "name": "Bookish Camp",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-09-17",
+    "end_date": "2026-09-20",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.bookisheventsmi.com/bookish-camp-2026",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "litup-festival",
+    "name": "LitUp Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-09-19",
+    "end_date": "2026-09-19",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.mymcpl.org/features/litup",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "orange-county-childrens-book-festival",
+    "name": "Orange County Children's Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-09-20",
+    "end_date": "2026-09-20",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.kidsbookfestival.com/event-info",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "brooklyn-book-festival",
+    "name": "Brooklyn Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-09-20",
+    "end_date": "2026-09-26",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://brooklynbookfestival.org/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "central-wisconsin-book-festival",
+    "name": "Central Wisconsin Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-09-23",
+    "end_date": "2026-09-27",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://mcpl.us/cwbf/about/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "bookmarks-festival-of-books-and-authors",
+    "name": "Bookmarks Festival of Books and Authors",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-09-24",
+    "end_date": "2026-09-27",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.bookmarksnc.org/festival/information",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "history-book-festival",
+    "name": "History Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-09-25",
+    "end_date": "2026-09-27",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.historybookfestival.org/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "faulkner-for-all",
+    "name": "Faulkner for All!",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-09-25",
+    "end_date": "2026-09-28",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://faulknersociety.org/faulkner-for-all/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "provincetown-book-festival",
+    "name": "Provincetown Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-09-25",
+    "end_date": "2026-09-27",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.provincetownbookfestival.org/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "harbor-springs-festival-of-the-book",
+    "name": "Harbor Springs Festival of the Book",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-09-25",
+    "end_date": "2026-09-27",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.hsfotb.org/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "kansas-book-festival",
+    "name": "Kansas Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-09-26",
+    "end_date": "2026-09-26",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://kansasbookfestival.com/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "mississippi-book-festival",
+    "name": "Mississippi Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-09-26",
+    "end_date": "2026-09-26",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://msbookfestival.com/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "albany-book-festival",
+    "name": "Albany Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-09-26",
+    "end_date": "2026-09-26",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.albanybookfestival.com/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "chappaqua-childrens-book-festival",
+    "name": "Chappaqua Children's Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-09-26",
+    "end_date": "2026-09-26",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://ccbfestival.org/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "books-books-books-event",
+    "name": "Books Books Books Event",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-09-26",
+    "end_date": "2026-09-26",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://booksbooksbooksevent.com/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "jackson-hole-book-festival",
+    "name": "Jackson Hole Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-09-26",
+    "end_date": "2026-09-26",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://jacksonholebookfestival.org/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "six-bridges-festival",
+    "name": "Six Bridges Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-09-27",
+    "end_date": "2026-10-04",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://sixbridgesbookfestival.org/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "decatur-book-festival",
+    "name": "Decatur Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-10-02",
+    "end_date": "2026-10-03",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.decaturbookfestival.com/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "heartland-book-festival",
+    "name": "Heartland Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-10-02",
+    "end_date": "2026-10-03",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.heartlandbookfest.org/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "saratoga-book-festival",
+    "name": "Saratoga Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-10-02",
+    "end_date": "2026-10-04",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://friends.sspl.org/book-festival/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "page-pen-festival",
+    "name": "Page & Pen Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-10-03",
+    "end_date": "2026-10-03",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.myoviedomall.com/pageandpen/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "edwardsville-book-festival",
+    "name": "Edwardsville Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-10-03",
+    "end_date": "2026-10-03",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.facebook.com/events/112-s-kansas-st-edwardsville-il-united-states-illinois-62025/edwardsville-book-festival/2437404003371204",
+      "authority": "social",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "needs-verification"
+  },
+  {
+    "id": "deep-valley-book-festival",
+    "name": "Deep Valley Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-10-03",
+    "end_date": "2026-10-03",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.deepvalleybookfestival.com/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "collingswood-book-festival",
+    "name": "Collingswood Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-10-03",
+    "end_date": "2026-10-03",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.collingswoodbookfestival.com/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "southern-new-mexico-book-festival",
+    "name": "Southern New Mexico Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-10-03",
+    "end_date": "2026-10-03",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://lascruceswritersgroup.org/index.php/2026/04/16/2026-southern-new-mexico-book-festival/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "boerne-book-festival",
+    "name": "Boerne Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-10-03",
+    "end_date": "2026-10-03",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.boernebookfest.com/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "fredericksburg-independent-book-festival",
+    "name": "Fredericksburg Independent Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-10-03",
+    "end_date": "2026-10-03",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://fredbookfest.com/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "litquake-festival",
+    "name": "Litquake Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-10-08",
+    "end_date": "2026-10-24",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.litquake.org/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "morristown-festival-of-books",
+    "name": "Morristown Festival of Books",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-10-09",
+    "end_date": "2026-10-10",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://morristownbooks.org/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "bookmarked-literary-arts-festival",
+    "name": "Bookmarked Literary Arts Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-10-09",
+    "end_date": "2026-10-11",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://bookmarkedliteraryarts.com/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "maryland-writers-association-brain-to-bookshelf",
+    "name": "Maryland Writers' Association Brain to Bookshelf",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-10-10",
+    "end_date": "2026-10-11",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://marylandwriters.org/MWA_2026_From_Brain_to_Bookshelf_Annual_Conference",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "10th-cascadia-poetry-festival",
+    "name": "10th Cascadia Poetry Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-10-10",
+    "end_date": "2026-10-12",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://cascadiapoeticslab.org/2026-cascadia-poetry-festival-10/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "warwick-childrens-book-festival",
+    "name": "Warwick Children's Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-10-11",
+    "end_date": "2026-10-11",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.warwickchildrensbookfestival.org/about-festival/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "easton-book-festival",
+    "name": "Easton Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-10-12",
+    "end_date": "2026-10-18",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.eastonbookfestival.com/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "virginia-childrens-book-festival",
+    "name": "Virginia Children's Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-10-14",
+    "end_date": "2026-10-16",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.vachildrensbookfestival.org/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "wisconsin-book-festival",
+    "name": "Wisconsin Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-10-15",
+    "end_date": "2026-10-18",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.wisconsinbookfestival.org/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "brattleboro-literary-festival",
+    "name": "Brattleboro Literary Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-10-16",
+    "end_date": "2026-10-18",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://brattleborolitfest.org/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "selfpubcon-alli",
+    "name": "SelfPubCon (ALLi)",
+    "category": "publishing",
+    "subcategory": "writers-conference",
+    "importance": "regional",
+    "start_date": "2026-10-17",
+    "end_date": "2026-10-18",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "authors"
+    ],
+    "source": {
+      "url": "https://selfpublishingadvice.org/conference/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "5th-annual-desert-foothills-book-festival",
+    "name": "5th Annual Desert Foothills Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-10-17",
+    "end_date": "2026-10-17",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://desertfoothillsbookfestival.com/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "las-vegas-book-festival",
+    "name": "Las Vegas Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-10-17",
+    "end_date": "2026-10-17",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://lasvegasbookfestival.com/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "boston-book-festival",
+    "name": "Boston Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-10-17",
+    "end_date": "2026-10-17",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://bostonbookfest.org/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "the-southern-festival-of-books",
+    "name": "The Southern Festival of Books",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-10-17",
+    "end_date": "2026-10-18",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.sofestofbooks.org/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "iowa-city-book-festival",
+    "name": "Iowa City Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-10-19",
+    "end_date": "2026-10-25",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.iowacityofliterature.org/icbf/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "chippewa-valley-book-festival",
+    "name": "Chippewa Valley Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-10-19",
+    "end_date": "2026-10-24",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.cvbookfest.org/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "national-black-book-festival",
+    "name": "National Black Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-10-22",
+    "end_date": "2026-10-24",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.nationalblackbookfestival.com/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "fall-in-love-new-england",
+    "name": "Fall In Love New England",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-10-23",
+    "end_date": "2026-10-25",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.fallinlovenewengland.com/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "pat-conroy-literary-festival",
+    "name": "Pat Conroy Literary Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-10-23",
+    "end_date": "2026-10-25",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://patconroyliterarycenter.org/festival/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "louisville-book-festival",
+    "name": "Louisville Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-10-24",
+    "end_date": "2026-10-24",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.louisvillebookfestival.com/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "west-virginia-book-festival",
+    "name": "West Virginia Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-10-24",
+    "end_date": "2026-10-24",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "http://www.wvbookfestival.org/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "louisiana-book-festival",
+    "name": "Louisiana Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-10-31",
+    "end_date": "2026-10-31",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.louisianabookfestival.org/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "book-festival-of-the-mjcca",
+    "name": "Book Festival of the MJCCA",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-11-01",
+    "end_date": "2026-11-22",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.atlantajcc.org/our-programs/arts-authors/book-festival/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "portland-book-festival",
+    "name": "Portland Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-11-02",
+    "end_date": "2026-11-08",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://literary-arts.org/about/programs/portland-book-festival/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "charleston-literary-festival",
+    "name": "Charleston Literary Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-11-06",
+    "end_date": "2026-11-15",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.charlestonliteraryfestival.com/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "kentucky-book-festival",
+    "name": "Kentucky Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-11-07",
+    "end_date": "2026-11-07",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://kybookfestival.org/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "twin-cities-book-festival",
+    "name": "Twin Cities Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-11-07",
+    "end_date": "2026-11-07",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://twincitiesbookfestival.com/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "the-rochester-children-and-teens-book-festival",
+    "name": "The Rochester Children and Teens Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-11-07",
+    "end_date": "2026-11-07",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.rcbfest.com/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "author-nation-largest-indie-hybrid-author-conference",
+    "name": "Author Nation (largest indie/hybrid author conference)",
+    "category": "publishing",
+    "subcategory": "writers-conference",
+    "importance": "regional",
+    "start_date": "2026-11-10",
+    "end_date": "2026-11-14",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.authornation.live/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "twentynine-palms-book-festival",
+    "name": "Twentynine Palms Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-11-13",
+    "end_date": "2026-11-15",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.29pbf.com/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "yallfest-book-festival",
+    "name": "YALLFest Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-11-13",
+    "end_date": "2026-11-14",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.yallfest.org/festival-info",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "books-by-the-banks-regional-book-festival",
+    "name": "Books by the Banks Regional Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-11-14",
+    "end_date": "2026-11-14",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://booksbythebanks.org/about-us/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "texas-book-festival",
+    "name": "Texas Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-11-14",
+    "end_date": "2026-11-15",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://texasbookfestival.org/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "miami-book-fair",
+    "name": "Miami Book Fair",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-11-15",
+    "end_date": "2026-11-22",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://miamibookfair.com/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "a2-community-bookfest",
+    "name": "A2 Community Bookfest",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-11-15",
+    "end_date": "2026-11-15",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://aadl.org/bookfest",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "writerfest-nashville",
+    "name": "WriterFest Nashville",
+    "category": "publishing",
+    "subcategory": "writers-conference",
+    "importance": "regional",
+    "start_date": "2026-11-20",
+    "end_date": "2026-11-21",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.writerfestnashville.com/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "love-on-the-beach-book-signing",
+    "name": "Love on the Beach Book Signing",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-08-01",
+    "end_date": "2026-08-02",
+    "recurrence": "annual",
+    "location": {
+      "country": "AU"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.facebook.com/LoveOnTheBeachAU/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "needs-verification"
+  },
+  {
+    "id": "indie-bookworm-event",
+    "name": "Indie Bookworm Event",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-08-09",
+    "end_date": "2026-08-09",
+    "recurrence": "annual",
+    "location": {
+      "country": "AU"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.thebookbooth.com.au/events",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "edinburgh-international-book-festival",
+    "name": "Edinburgh International Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-08-15",
+    "end_date": "2026-08-30",
+    "recurrence": "annual",
+    "location": {
+      "country": "UK"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.edinburghfestivalcity.com/festivals/edinburgh-international-book-festival",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "book-brahma-literature-festival",
+    "name": "Book Brahma Literature Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-08-21",
+    "end_date": "2026-08-23",
+    "recurrence": "annual",
+    "location": {
+      "country": "IN"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://bookbrahmalitfest.com/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "islay-book-festival",
+    "name": "Islay Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-08-27",
+    "end_date": "2026-08-30",
+    "recurrence": "annual",
+    "location": {
+      "country": "UK"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.islaybookfestival.co.uk/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "romance-on-the-vines",
+    "name": "Romance on the Vines",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-08-29",
+    "end_date": "2026-08-29",
+    "recurrence": "annual",
+    "location": {
+      "country": "AU"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://beventi.co/event/romance-on-the-vines-2026-au-227090596939",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "word-christchurch",
+    "name": "WORD Christchurch",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-09-01",
+    "end_date": "2026-09-06",
+    "recurrence": "annual",
+    "location": {
+      "country": "NZ"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://wordchristchurch.co.nz/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "berlin-international-literature-festival",
+    "name": "Berlin International Literature Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-09-03",
+    "end_date": "2026-09-16",
+    "recurrence": "annual",
+    "location": {
+      "country": "DE"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://literaturfestival.com/en/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "open-book-festival",
+    "name": "Open Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-09-04",
+    "end_date": "2026-09-06",
+    "recurrence": "annual",
+    "location": {
+      "country": "ZA"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://openbookfestival.co.za/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "chiswick-book-festival",
+    "name": "Chiswick Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-09-09",
+    "end_date": "2026-09-14",
+    "recurrence": "annual",
+    "location": {
+      "country": "UK"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.chiswickbookfestival.net/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "read-my-world",
+    "name": "Read My World",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-09-10",
+    "end_date": "2026-09-12",
+    "recurrence": "annual",
+    "location": {
+      "country": "NL"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://readmyworld.nl/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "lviv-international-bookforum",
+    "name": "Lviv International BookForum",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-09-10",
+    "end_date": "2026-09-13",
+    "recurrence": "annual",
+    "location": {
+      "country": "UA"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://bookforum.ua/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "bloody-scotland",
+    "name": "Bloody Scotland",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-09-18",
+    "end_date": "2026-09-20",
+    "recurrence": "annual",
+    "location": {
+      "country": "UK"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://bloodyscotland.com/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "macondo-literary-festival",
+    "name": "Macondo Literary Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-09-18",
+    "end_date": "2026-09-20",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.macondolitfest.org/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "secrets-in-the-pages",
+    "name": "Secrets in the Pages",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-09-19",
+    "end_date": "2026-09-19",
+    "recurrence": "annual",
+    "location": {
+      "country": "AU"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.secretsinthepages.com.au/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "wigtown-book-festival",
+    "name": "Wigtown Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-09-25",
+    "end_date": "2026-10-04",
+    "recurrence": "annual",
+    "location": {
+      "country": "UK"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.wigtownbookfestival.com/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "henley-literary-festival",
+    "name": "Henley Literary Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-10-02",
+    "end_date": "2026-10-11",
+    "recurrence": "annual",
+    "location": {
+      "country": "UK"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.henleyliteraryfestival.co.uk/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "brisbane-writers-festival",
+    "name": "Brisbane Writers Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-10-08",
+    "end_date": "2026-10-11",
+    "recurrence": "annual",
+    "location": {
+      "country": "AU"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://bwf.org.au/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "durham-book-festival",
+    "name": "Durham Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-10-09",
+    "end_date": "2026-10-11",
+    "recurrence": "annual",
+    "location": {
+      "country": "UK"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://newwritingnorth.com/durham-book-festival/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "cheltenham-literature-festival",
+    "name": "Cheltenham Literature Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-10-09",
+    "end_date": "2026-10-18",
+    "recurrence": "annual",
+    "location": {
+      "country": "UK"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.cheltenhamfestivals.org/festivals/literature-festival",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "once-upon-a-fairytale",
+    "name": "Once Upon a Fairytale",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-10-10",
+    "end_date": "2026-10-10",
+    "recurrence": "annual",
+    "location": {
+      "country": "AU"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.tickettailor.com/events/kristendovnik/1384793",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "cliveden-literary-festival",
+    "name": "Cliveden Literary Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-10-10",
+    "end_date": "2026-10-11",
+    "recurrence": "annual",
+    "location": {
+      "country": "UK"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://clivedenliteraryfestival.org/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "wordfests-imaginairium",
+    "name": "Wordfest's Imaginairium",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-10-13",
+    "end_date": "2026-10-18",
+    "recurrence": "annual",
+    "location": {
+      "country": "CA"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://wordfest.com/festival/imaginairium/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "wimbledon-bookfest",
+    "name": "Wimbledon BookFest",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-10-15",
+    "end_date": "2026-10-25",
+    "recurrence": "annual",
+    "location": {
+      "country": "UK"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.wimbledonbookfest.org/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "festival-qu-bec-en-toutes-lettres",
+    "name": "Festival Québec en toutes lettres",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-10-15",
+    "end_date": "2026-10-25",
+    "recurrence": "annual",
+    "location": {
+      "country": "CA"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://quebecentouteslettres.qc.ca/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "queenscliffe-literary-festival",
+    "name": "Queenscliffe Literary Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-10-16",
+    "end_date": "2026-10-25",
+    "recurrence": "annual",
+    "location": {
+      "country": "AU"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.queenscliffeliteraryfestival.com.au/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "vancouver-writers-fest",
+    "name": "Vancouver Writers Fest",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-10-19",
+    "end_date": "2026-10-25",
+    "recurrence": "annual",
+    "location": {
+      "country": "CA"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://writersfest.bc.ca/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "ubud-writers-and-readers-festival",
+    "name": "Ubud Writers and Readers Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-10-21",
+    "end_date": "2026-10-25",
+    "recurrence": "annual",
+    "location": {
+      "country": "ID"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.ubudwritersfestival.com/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "globale-festival",
+    "name": "globaleº Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-10-26",
+    "end_date": "2026-11-01",
+    "recurrence": "annual",
+    "location": {
+      "country": "DE"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://globale-literaturfestival.de/en",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "flagship-fall-festival",
+    "name": "Flagship Fall Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-10-27",
+    "end_date": "2026-11-01",
+    "recurrence": "annual",
+    "location": {
+      "country": "CA"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://festivalofauthors.ca/flagship-fall-festival/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "ake-arts-book-festival",
+    "name": "AKE Arts & Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-11-04",
+    "end_date": "2026-11-08",
+    "recurrence": "annual",
+    "location": {
+      "country": "NG"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://akefestival.org/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "stroud-book-festival",
+    "name": "Stroud Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-11-04",
+    "end_date": "2026-11-08",
+    "recurrence": "annual",
+    "location": {
+      "country": "UK"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://stroudbookfestival.org.uk/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "dublin-book-festival",
+    "name": "Dublin Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-11-04",
+    "end_date": "2026-11-08",
+    "recurrence": "annual",
+    "location": {
+      "country": "IE"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://dublinbookfestival.com/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "the-malta-book-festival",
+    "name": "The Malta Book Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-11-04",
+    "end_date": "2026-11-08",
+    "recurrence": "annual",
+    "location": {
+      "country": "MT"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.gaolf.org/festivals/the-malta-book-festival/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-literary-festival-cyprus",
+    "name": "International Literary Festival, Cyprus",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-11-05",
+    "end_date": "2026-11-08",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.versopolis.com/festival/26/international-literary-festival-to-the-sea-girt-shores-of-cyprus",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "gibunco-gibraltar-literary-festival",
+    "name": "Gibunco Gibraltar Literary Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-11-09",
+    "end_date": "2026-11-15",
+    "recurrence": "annual",
+    "location": {
+      "country": "GI"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.gibraltarliteraryfestival.gi/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "singapore-writers-festival",
+    "name": "Singapore Writers Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-11-13",
+    "end_date": "2026-11-22",
+    "recurrence": "annual",
+    "location": {
+      "country": "SG"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.singaporewritersfestival.com/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "dingle-literary-festival",
+    "name": "Dingle Literary Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-11-20",
+    "end_date": "2026-11-22",
+    "recurrence": "annual",
+    "location": {
+      "country": "IE"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://dinglelit.ie/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "george-town-literary-festival",
+    "name": "George Town Literary Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-11-27",
+    "end_date": "2026-11-29",
+    "recurrence": "annual",
+    "location": {
+      "country": "MY"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.georgetownlitfest.com/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "manorama-hortus",
+    "name": "Manorama Hortus",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-12-03",
+    "end_date": "2026-12-06",
+    "recurrence": "annual",
+    "location": {
+      "country": "IN"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://www.manoramahortus.com/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "bangalore-literature-festival",
+    "name": "Bangalore Literature Festival",
+    "category": "publishing",
+    "subcategory": "book-festival",
+    "importance": "regional",
+    "start_date": "2026-12-11",
+    "end_date": "2026-12-13",
+    "recurrence": "annual",
+    "location": {
+      "country": "IN"
+    },
+    "audiences": [
+      "readers",
+      "authors"
+    ],
+    "source": {
+      "url": "https://bangaloreliteraturefestival.org/",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  }
+]
