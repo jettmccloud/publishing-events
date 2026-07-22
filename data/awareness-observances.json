@@ -1,0 +1,186 @@
+[
+  {
+    "id": "black-history-month",
+    "name": "Black History Month",
+    "category": "observance",
+    "subcategory": "awareness-month",
+    "importance": "major",
+    "start_date": "2026-02-01",
+    "end_date": "2026-02-28",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/GSA/digitalgov.gov/wiki/Content-calendar",
+      "authority": "gsa",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "womens-history-month",
+    "name": "Women's History Month",
+    "category": "observance",
+    "subcategory": "awareness-month",
+    "importance": "major",
+    "start_date": "2026-03-01",
+    "end_date": "2026-03-31",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/GSA/digitalgov.gov/wiki/Content-calendar",
+      "authority": "gsa",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "deaf-history-month",
+    "name": "Deaf History Month",
+    "category": "observance",
+    "subcategory": "awareness-month",
+    "importance": "major",
+    "start_date": "2026-03-13",
+    "end_date": "2026-04-15",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/GSA/digitalgov.gov/wiki/Content-calendar",
+      "authority": "gsa",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "pride-month",
+    "name": "Pride Month",
+    "category": "observance",
+    "subcategory": "awareness-month",
+    "importance": "major",
+    "start_date": "2026-06-01",
+    "end_date": "2026-06-30",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/GSA/digitalgov.gov/wiki/Content-calendar",
+      "authority": "gsa",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "hispanic-heritage-month",
+    "name": "Hispanic Heritage Month",
+    "category": "observance",
+    "subcategory": "awareness-month",
+    "importance": "major",
+    "start_date": "2026-09-15",
+    "end_date": "2026-10-15",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/GSA/digitalgov.gov/wiki/Content-calendar",
+      "authority": "gsa",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "disability-employment-awareness-month",
+    "name": "National Disability Employment Awareness Month",
+    "category": "observance",
+    "subcategory": "awareness-month",
+    "importance": "major",
+    "start_date": "2026-10-01",
+    "end_date": "2026-10-31",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/GSA/digitalgov.gov/wiki/Content-calendar",
+      "authority": "gsa",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "cybersecurity-awareness-month",
+    "name": "Cybersecurity Awareness Month",
+    "category": "observance",
+    "subcategory": "awareness-month",
+    "importance": "major",
+    "start_date": "2026-10-01",
+    "end_date": "2026-10-31",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/GSA/digitalgov.gov/wiki/Content-calendar",
+      "authority": "gsa",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "native-american-heritage-month",
+    "name": "Native American Heritage Month",
+    "category": "observance",
+    "subcategory": "awareness-month",
+    "importance": "major",
+    "start_date": "2026-11-01",
+    "end_date": "2026-11-30",
+    "recurrence": "annual",
+    "location": {
+      "country": "US"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/GSA/digitalgov.gov/wiki/Content-calendar",
+      "authority": "gsa",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  }
+]

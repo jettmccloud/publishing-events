@@ -1,0 +1,89 @@
+[
+  {
+    "id": "fifa-womens-world-cup-2027",
+    "name": "FIFA Women's World Cup 2027",
+    "category": "sports",
+    "subcategory": "tentpole",
+    "importance": "flagship",
+    "start_date": "2027-06-24",
+    "end_date": "2027-07-25",
+    "recurrence": "one-off",
+    "location": {
+      "country": "BR"
+    },
+    "audiences": [
+      "general-public",
+      "media"
+    ],
+    "topics": [
+      "soccer",
+      "football",
+      "womens sports",
+      "sports"
+    ],
+    "source": {
+      "url": "https://www.fifa.com/en/tournaments/womens/womensworldcup/brazil-2027/organisation",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "la28-summer-olympics",
+    "name": "LA28 Summer Olympics",
+    "category": "sports",
+    "subcategory": "tentpole",
+    "importance": "flagship",
+    "start_date": "2028-07-14",
+    "end_date": "2028-07-30",
+    "recurrence": "one-off",
+    "location": {
+      "country": "US",
+      "city": "Los Angeles"
+    },
+    "audiences": [
+      "general-public",
+      "media"
+    ],
+    "topics": [
+      "olympics",
+      "sports",
+      "athletics"
+    ],
+    "source": {
+      "url": "https://www.lacoliseum.com/la28-unveils-ceremony-locations",
+      "authority": "organizer",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "confirmed"
+  },
+  {
+    "id": "super-bowl-lxi",
+    "name": "Super Bowl LXI",
+    "category": "sports",
+    "subcategory": "tentpole",
+    "importance": "flagship",
+    "start_date": "2027-02-14",
+    "end_date": "2027-02-14",
+    "recurrence": "one-off",
+    "location": {
+      "country": "US",
+      "city": "Inglewood"
+    },
+    "audiences": [
+      "general-public",
+      "media"
+    ],
+    "topics": [
+      "football",
+      "nfl",
+      "sports"
+    ],
+    "source": {
+      "url": "https://www.nfl.com/news/mercedes-benz-stadium-in-atlanta-to-host-super-bowl-lxii-in-2028",
+      "authority": "league",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "confirmed"
+  }
+]

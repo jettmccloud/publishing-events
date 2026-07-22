@@ -1,0 +1,3337 @@
+[
+  {
+    "id": "world-statistics-day",
+    "name": "World Statistics Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-10-20",
+    "end_date": "2026-10-20",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-of-commemoration-in-memory-of-the-victims-",
+    "name": "International Day of Commemoration in Memory of the Victims of the Holocaust",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-01-27",
+    "end_date": "2026-01-27",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-cancer-day",
+    "name": "World Cancer Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-02-04",
+    "end_date": "2026-02-04",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-of-zero-tolerance-to-female-genital-mutila",
+    "name": "International Day of Zero Tolerance to Female Genital Mutilation",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-02-06",
+    "end_date": "2026-02-06",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-of-women-and-girls-in-science",
+    "name": "International Day of Women and Girls in Science",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-02-11",
+    "end_date": "2026-02-11",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-radio-day",
+    "name": "World Radio Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-02-13",
+    "end_date": "2026-02-13",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-day-of-social-justice",
+    "name": "World Day of Social Justice",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-02-20",
+    "end_date": "2026-02-20",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-mother-language-day",
+    "name": "International Mother Language Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-02-21",
+    "end_date": "2026-02-21",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "zero-discrimination-day",
+    "name": "Zero Discrimination Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-03-01",
+    "end_date": "2026-03-01",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-wildlife-day",
+    "name": "World Wildlife Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-03-03",
+    "end_date": "2026-03-03",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-women-s-day",
+    "name": "International Women's Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-03-08",
+    "end_date": "2026-03-08",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-of-happiness",
+    "name": "International Day of Happiness",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-03-20",
+    "end_date": "2026-03-20",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "french-language-day",
+    "name": "French Language Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-03-20",
+    "end_date": "2026-03-20",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-for-the-elimination-of-racial-discriminati",
+    "name": "International Day for the Elimination of Racial Discrimination",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-03-21",
+    "end_date": "2026-03-21",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-poetry-day",
+    "name": "World Poetry Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-03-21",
+    "end_date": "2026-03-21",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-of-nowruz",
+    "name": "International Day of Nowruz",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-03-21",
+    "end_date": "2026-03-21",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-down-syndrome-day",
+    "name": "World Down Syndrome Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-03-21",
+    "end_date": "2026-03-21",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-of-forests",
+    "name": "International Day of Forests",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-03-21",
+    "end_date": "2026-03-21",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-water-day",
+    "name": "World Water Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-03-22",
+    "end_date": "2026-03-22",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-meteorological-day",
+    "name": "World Meteorological Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-03-23",
+    "end_date": "2026-03-23",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-tuberculosis-day",
+    "name": "World Tuberculosis Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-03-24",
+    "end_date": "2026-03-24",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-for-the-right-to-the-truth-concerning-gros",
+    "name": "International Day for the Right to the Truth concerning Gross Human Rights Violations and for the Dignity of Victims",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-03-24",
+    "end_date": "2026-03-24",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-of-remembrance-of-the-victims-of-slavery-a",
+    "name": "International Day of Remembrance of the Victims of Slavery and the Transatlantic Slave Trade",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-03-25",
+    "end_date": "2026-03-25",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-of-solidarity-with-detained-and-missing-st",
+    "name": "International Day of Solidarity with Detained and Missing Staff Members",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-03-25",
+    "end_date": "2026-03-25",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-autism-awareness-day",
+    "name": "World Autism Awareness Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-04-02",
+    "end_date": "2026-04-02",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-for-mine-awareness-and-assistance-in-mine-",
+    "name": "International Day for Mine Awareness and Assistance in Mine Action",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-04-04",
+    "end_date": "2026-04-04",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-of-sport-for-development-and-peace",
+    "name": "International Day of Sport for Development and Peace",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-04-06",
+    "end_date": "2026-04-06",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-of-reflection-on-the-genocide-in-rwanda",
+    "name": "International Day of Reflection on the Genocide in Rwanda",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-04-07",
+    "end_date": "2026-04-07",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-health-day",
+    "name": "World Health Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-04-07",
+    "end_date": "2026-04-07",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-of-human-space-flight",
+    "name": "International Day of Human Space Flight",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-04-12",
+    "end_date": "2026-04-12",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "chinese-language-day",
+    "name": "Chinese Language Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-04-20",
+    "end_date": "2026-04-20",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-creativity-and-innovation-day",
+    "name": "World Creativity and Innovation Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-04-21",
+    "end_date": "2026-04-21",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-mother-earth-day",
+    "name": "International Mother Earth Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-04-22",
+    "end_date": "2026-04-22",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "spanish-language-day",
+    "name": "Spanish Language Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-04-23",
+    "end_date": "2026-04-23",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-book-and-copyright-day",
+    "name": "World Book and Copyright Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-04-23",
+    "end_date": "2026-04-23",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "english-language-day",
+    "name": "English Language Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-04-23",
+    "end_date": "2026-04-23",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-malaria-day",
+    "name": "World Malaria Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-04-25",
+    "end_date": "2026-04-25",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-chernobyl-disaster-remembrance-day",
+    "name": "International Chernobyl Disaster Remembrance Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-04-26",
+    "end_date": "2026-04-26",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-intellectual-property-day",
+    "name": "World Intellectual Property Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-04-26",
+    "end_date": "2026-04-26",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-day-for-safety-and-health-at-work",
+    "name": "World Day for Safety and Health at Work",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-04-28",
+    "end_date": "2026-04-28",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "day-of-remembrance-for-all-victims-of-chemical-warfare",
+    "name": "Day of Remembrance for all Victims of Chemical Warfare",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-04-29",
+    "end_date": "2026-04-29",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-jazz-day",
+    "name": "International Jazz Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-04-30",
+    "end_date": "2026-04-30",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-tuna-day",
+    "name": "World Tuna Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-05-02",
+    "end_date": "2026-05-02",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-press-freedom-day",
+    "name": "World Press Freedom Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-05-03",
+    "end_date": "2026-05-03",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "time-of-remembrance-and-reconciliation-for-those-who-lost-th",
+    "name": "Time of Remembrance and Reconciliation for Those Who Lost Their Lives During the Second World War",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-05-04",
+    "end_date": "2026-05-04",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-migratory-bird-day",
+    "name": "World Migratory Bird Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-05-10",
+    "end_date": "2026-05-10",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "vesak-the-day-of-the-full-moon",
+    "name": "\"Vesak\"\\, the Day of the Full Moon",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-05-10",
+    "end_date": "2026-05-10",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-of-families",
+    "name": "International Day of Families",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-05-15",
+    "end_date": "2026-05-15",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-telecommunication-and-information-society-day",
+    "name": "World Telecommunication and Information Society Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-05-17",
+    "end_date": "2026-05-17",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-day-for-cultural-diversity-for-dialogue-and-developmen",
+    "name": "World Day for Cultural Diversity for Dialogue and Development",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-05-21",
+    "end_date": "2026-05-21",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-for-biological-diversity",
+    "name": "International Day for Biological Diversity",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-05-22",
+    "end_date": "2026-05-22",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-to-end-obstetric-fistula",
+    "name": "International Day to End Obstetric Fistula",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-05-23",
+    "end_date": "2026-05-23",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-of-un-peacekeepers",
+    "name": "International Day of UN Peacekeepers",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-05-29",
+    "end_date": "2026-05-29",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-no-tobacco-day",
+    "name": "World No-Tobacco Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-05-31",
+    "end_date": "2026-05-31",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "global-day-of-parents",
+    "name": "Global Day of Parents",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-06-01",
+    "end_date": "2026-06-01",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-of-innocent-children-victims-of-aggression",
+    "name": "International Day of Innocent Children Victims of Aggression",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-06-04",
+    "end_date": "2026-06-04",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-environment-day",
+    "name": "World Environment Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-06-05",
+    "end_date": "2026-06-05",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "russian-language-day",
+    "name": "Russian Language Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-06-06",
+    "end_date": "2026-06-06",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-oceans-day",
+    "name": "World Oceans Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-06-08",
+    "end_date": "2026-06-08",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-day-against-child-labour",
+    "name": "World Day Against Child Labour",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-06-12",
+    "end_date": "2026-06-12",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-albinism-awareness-day",
+    "name": "International Albinism Awareness Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-06-13",
+    "end_date": "2026-06-13",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-blood-donor-day",
+    "name": "World Blood Donor Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-06-14",
+    "end_date": "2026-06-14",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-elder-abuse-awareness-day",
+    "name": "World Elder Abuse Awareness Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-06-15",
+    "end_date": "2026-06-15",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-of-family-remittances",
+    "name": "International Day of Family Remittances",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-06-16",
+    "end_date": "2026-06-16",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-day-to-combat-desertification-and-drought",
+    "name": "World Day to Combat Desertification and Drought",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-06-17",
+    "end_date": "2026-06-17",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "sustainable-gastronomy-day",
+    "name": "Sustainable Gastronomy Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-06-18",
+    "end_date": "2026-06-18",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-for-the-elimination-of-sexual-violence-in-",
+    "name": "International Day for the Elimination of Sexual Violence in Conflict",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-06-19",
+    "end_date": "2026-06-19",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-refugee-day",
+    "name": "World Refugee Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-06-20",
+    "end_date": "2026-06-20",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-of-yoga",
+    "name": "International Day of Yoga",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-06-21",
+    "end_date": "2026-06-21",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "united-nations-public-service-day",
+    "name": "United Nations Public Service Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-06-23",
+    "end_date": "2026-06-23",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-widows-day",
+    "name": "International Widows' Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-06-23",
+    "end_date": "2026-06-23",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "day-of-the-seafarer",
+    "name": "Day of the Seafarer",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-06-25",
+    "end_date": "2026-06-25",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-against-drug-abuse-and-illicit-trafficking",
+    "name": "International Day against Drug Abuse and Illicit Trafficking",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-06-26",
+    "end_date": "2026-06-26",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "united-nations-international-day-in-support-of-victims-of-to",
+    "name": "United Nations International Day in Support of Victims of Torture",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-06-26",
+    "end_date": "2026-06-26",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "micro-small-and-medium-sized-enterprises-day",
+    "name": "Micro-\\, Small and Medium-sized Enterprises Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-06-27",
+    "end_date": "2026-06-27",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-of-the-tropics",
+    "name": "International Day of the Tropics",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-06-29",
+    "end_date": "2026-06-29",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-asteroid-day",
+    "name": "International Asteroid Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-06-30",
+    "end_date": "2026-06-30",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-of-cooperatives",
+    "name": "International Day of Cooperatives",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-07-01",
+    "end_date": "2026-07-01",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-population-day",
+    "name": "World Population Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-07-11",
+    "end_date": "2026-07-11",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-youth-skills-day",
+    "name": "World Youth Skills Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-07-15",
+    "end_date": "2026-07-15",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "nelson-mandela-international-day",
+    "name": "Nelson Mandela International Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-07-18",
+    "end_date": "2026-07-18",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-hepatitis-day",
+    "name": "World Hepatitis Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-07-28",
+    "end_date": "2026-07-28",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-of-friendship",
+    "name": "International Day of Friendship",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-07-30",
+    "end_date": "2026-07-30",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-day-against-trafficking-in-persons",
+    "name": "World Day against Trafficking in Persons",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-07-30",
+    "end_date": "2026-07-30",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-of-the-world-s-indigenous-peoples",
+    "name": "International Day of the World's Indigenous Peoples",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-08-09",
+    "end_date": "2026-08-09",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-youth-day",
+    "name": "International Youth Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-08-12",
+    "end_date": "2026-08-12",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-humanitarian-day",
+    "name": "World Humanitarian Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-08-19",
+    "end_date": "2026-08-19",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-for-the-remembrance-of-the-slave-trade-and",
+    "name": "International Day for the Remembrance of the Slave Trade and Its Abolition",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-08-23",
+    "end_date": "2026-08-23",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-against-nuclear-tests",
+    "name": "International Day against Nuclear Tests",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-08-29",
+    "end_date": "2026-08-29",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-of-the-victims-of-enforced-disappearances",
+    "name": "International Day of the Victims of Enforced Disappearances",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-08-30",
+    "end_date": "2026-08-30",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-of-charity",
+    "name": "International Day of Charity",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-09-05",
+    "end_date": "2026-09-05",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-literacy-day",
+    "name": "International Literacy Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-09-08",
+    "end_date": "2026-09-08",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "united-nations-day-for-south-south-cooperation",
+    "name": "United Nations Day for South-South Cooperation",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-09-12",
+    "end_date": "2026-09-12",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-of-democracy",
+    "name": "International Day of Democracy",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-09-15",
+    "end_date": "2026-09-15",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-for-the-preservation-of-the-ozone-layer",
+    "name": "International Day for the Preservation of the Ozone Layer",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-09-16",
+    "end_date": "2026-09-16",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-of-peace",
+    "name": "International Day of Peace",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-09-21",
+    "end_date": "2026-09-21",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-for-the-total-elimination-of-nuclear-weapo",
+    "name": "International Day for the Total Elimination of Nuclear Weapons",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-09-26",
+    "end_date": "2026-09-26",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-tourism-day",
+    "name": "World Tourism Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-09-27",
+    "end_date": "2026-09-27",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-for-universal-access-to-information",
+    "name": "International Day for Universal Access to Information",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-09-28",
+    "end_date": "2026-09-28",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-rabies-day",
+    "name": "World Rabies Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-09-28",
+    "end_date": "2026-09-28",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-maritime-day",
+    "name": "World Maritime Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-09-28",
+    "end_date": "2026-09-28",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-translation-day",
+    "name": "International Translation Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-09-30",
+    "end_date": "2026-09-30",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-of-older-persons",
+    "name": "International Day of Older Persons",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-10-01",
+    "end_date": "2026-10-01",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-of-non-violence",
+    "name": "International Day of Non-Violence",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-10-02",
+    "end_date": "2026-10-02",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-habitat-day",
+    "name": "World Habitat Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-10-02",
+    "end_date": "2026-10-02",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-teachers-day",
+    "name": "World Teachers’ Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-10-05",
+    "end_date": "2026-10-05",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-post-day",
+    "name": "World Post Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-10-09",
+    "end_date": "2026-10-09",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-mental-health-day",
+    "name": "World Mental Health Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-10-10",
+    "end_date": "2026-10-10",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-of-the-girl-child",
+    "name": "International Day of the Girl Child",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-10-11",
+    "end_date": "2026-10-11",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-for-disaster-reduction",
+    "name": "International Day for Disaster Reduction",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-10-13",
+    "end_date": "2026-10-13",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-of-rural-women",
+    "name": "International Day of Rural Women",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-10-15",
+    "end_date": "2026-10-15",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-food-day",
+    "name": "World Food Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-10-16",
+    "end_date": "2026-10-16",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-for-the-eradication-of-poverty",
+    "name": "International Day for the Eradication of Poverty",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-10-17",
+    "end_date": "2026-10-17",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "united-nations-day",
+    "name": "United Nations Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-10-24",
+    "end_date": "2026-10-24",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-development-information-day",
+    "name": "World Development Information Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-10-24",
+    "end_date": "2026-10-24",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-day-for-audiovisual-heritage",
+    "name": "World Day for Audiovisual Heritage",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-10-27",
+    "end_date": "2026-10-27",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-cities-day",
+    "name": "World Cities Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-10-31",
+    "end_date": "2026-10-31",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-to-end-impunity-for-crimes-against-journal",
+    "name": "International Day to End Impunity for Crimes against Journalists",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-11-02",
+    "end_date": "2026-11-02",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-tsunami-awareness-day",
+    "name": "World Tsunami Awareness Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-11-05",
+    "end_date": "2026-11-05",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-for-preventing-the-exploitation-of-the-env",
+    "name": "International Day for Preventing the Exploitation of the Environment in War and Armed Conflict",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-11-06",
+    "end_date": "2026-11-06",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-science-day-for-peace-and-development",
+    "name": "World Science Day for Peace and Development",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-11-10",
+    "end_date": "2026-11-10",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-diabetes-day",
+    "name": "World Diabetes Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-11-14",
+    "end_date": "2026-11-14",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-for-tolerance",
+    "name": "International Day for Tolerance",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-11-16",
+    "end_date": "2026-11-16",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-philosophy-day",
+    "name": "World Philosophy Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-11-16",
+    "end_date": "2026-11-16",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-toilet-day",
+    "name": "World Toilet Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-11-19",
+    "end_date": "2026-11-19",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-day-of-remembrance-for-road-traffic-victims",
+    "name": "World Day of Remembrance for Road Traffic Victims",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-11-19",
+    "end_date": "2026-11-19",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "africa-industrialization-day",
+    "name": "Africa Industrialization Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-11-20",
+    "end_date": "2026-11-20",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "universal-children-s-day",
+    "name": "Universal Children’s Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-11-20",
+    "end_date": "2026-11-20",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-television-day",
+    "name": "World Television Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-11-21",
+    "end_date": "2026-11-21",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-for-the-elimination-of-violence-against-wo",
+    "name": "International Day for the Elimination of Violence against Women",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-11-25",
+    "end_date": "2026-11-25",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-of-solidarity-with-the-palestinian-people",
+    "name": "International Day of Solidarity with the Palestinian People",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-11-29",
+    "end_date": "2026-11-29",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-aids-day",
+    "name": "World AIDS Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-12-01",
+    "end_date": "2026-12-01",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-for-the-abolition-of-slavery",
+    "name": "International Day for the Abolition of Slavery",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-12-02",
+    "end_date": "2026-12-02",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-of-persons-with-disabilities",
+    "name": "International Day of Persons with Disabilities",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-12-03",
+    "end_date": "2026-12-03",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-volunteer-day-for-economic-and-social-developm",
+    "name": "International Volunteer Day for Economic and Social Development",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-12-05",
+    "end_date": "2026-12-05",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "world-soil-day",
+    "name": "World Soil Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-12-05",
+    "end_date": "2026-12-05",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-civil-aviation-day",
+    "name": "International Civil Aviation Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-12-07",
+    "end_date": "2026-12-07",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-of-commemoration-and-dignity-of-the-victim",
+    "name": "International Day of Commemoration and Dignity of the Victims of the Crime of Genocide and of the Prevention of this Crime",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-12-09",
+    "end_date": "2026-12-09",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-anti-corruption-day",
+    "name": "International Anti-Corruption Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-12-09",
+    "end_date": "2026-12-09",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "human-rights-day",
+    "name": "Human Rights Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-12-10",
+    "end_date": "2026-12-10",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-mountain-day",
+    "name": "International Mountain Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-12-11",
+    "end_date": "2026-12-11",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-day-of-neutrality",
+    "name": "International Day of Neutrality",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-12",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-migrants-day",
+    "name": "International Migrants Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-18",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "arabic-language-day",
+    "name": "Arabic Language Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-18",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  },
+  {
+    "id": "international-human-solidarity-day",
+    "name": "International Human Solidarity Day",
+    "category": "observance",
+    "subcategory": "un-international-day",
+    "importance": "major",
+    "start_date": "2026-12-20",
+    "end_date": "2026-12-20",
+    "recurrence": "annual",
+    "location": {
+      "country": "INTL"
+    },
+    "audiences": [
+      "readers",
+      "media"
+    ],
+    "source": {
+      "url": "https://github.com/civilianEU/un-international-days",
+      "authority": "aggregator-un",
+      "retrieved_at": "2026-07-21"
+    },
+    "status": "listed"
+  }
+]
